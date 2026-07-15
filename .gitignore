@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode build output
+DerivedData/
+build/
+*.build/
+
+# Swift Package Manager caches
+.build/
+.swiftpm/
+
+# Local agent and planning artifacts
+/.atl/
+/AGENTS.md
+/IMPLEMENTATION_PLAN.md
+/docs/
